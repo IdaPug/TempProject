@@ -1,13 +1,12 @@
 import matplotlib.pyplot as plt
 import torch
 import typer
-from data import corrupt_mnist, MnistDataset
+from porject.data import corrupt_mnist_subset, MnistDataset
 
 
 def dataset_statistics(datadir: str = "data") -> None:
     """Compute dataset statistics."""
-    train_dataset, test_dataset = corrupt_mnist()
-    
+    train_dataset, test_dataset = corrupt_mnist_subset()
 
 
     print(f"Train dataset: ")
@@ -26,14 +25,14 @@ def dataset_statistics(datadir: str = "data") -> None:
     plt.title("Train label distribution")
     plt.xlabel("Label")
     plt.ylabel("Count")
-    plt.savefig("train_label_distribution.png")
+    plt.savefig("reports/figures/train_label_distribution.png")
     plt.close()
 
     plt.bar( range(len(test_label_distribution)), test_label_distribution)
     plt.title("Test label distribution")
     plt.xlabel("Label")
     plt.ylabel("Count")
-    plt.savefig("test_label_distribution.png")
+    plt.savefig("reports/figures/test_label_distribution.png")
     plt.close()
 
 
