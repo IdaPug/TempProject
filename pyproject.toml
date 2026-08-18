@@ -22,7 +22,7 @@ dependencies = [
     "fastapi==0.115.6",
     "matplotlib>=3.11.1",
     "numpy<2.0.0",
-    "torch==2.2.0",
+    "torch==2.13.0",
     "tree>=0.2.4",
     "typer==0.15.1",
     "uvicorn==0.34.0",
