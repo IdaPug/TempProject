@@ -1,0 +1,6 @@
+outs:
+- md5: 305600067bdcac626f316e2f3f054afb.dir
+  size: 110084810
+  nfiles: 4
+  hash: md5
+  path: processed
